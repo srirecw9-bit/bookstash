@@ -3,7 +3,7 @@ apiVersion: v1
 kind: Service
 
 metadata:
-  name: bookstash123
+  name: bookstash
   namespace: spring
 
 spec:
