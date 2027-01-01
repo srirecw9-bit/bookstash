@@ -8,7 +8,7 @@ public class BookStashController {
 @GetMapping("/")
 	public String home()
 	{ 
-	return "Welcome to KLH II-CSE STUDENTS";	
+	return "Welcome to new year 2027";	
 		
 	}
 
